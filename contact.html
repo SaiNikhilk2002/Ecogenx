@@ -107,11 +107,17 @@
     <div class="row g-4">
       <!-- Contact Form -->
       <div class="col-lg-6">
-        <form action="https://formsubmit.co/b6e3809fbacfa3d901e8e007a8eed0a1" method="POST">
+        <form action="https://formsubmit.co/info@ecogenx.in" method="POST">
+          <!-- Disable FormSubmit captcha -->
           <input type="hidden" name="_captcha" value="false">
+          <!-- Send to specific recipient (redundant with action but explicit) -->
+          <input type="hidden" name="_to" value="info@ecogenx.in">
+          <!-- Optional: set a clear subject for the incoming email -->
+          <input type="hidden" name="_subject" value="New contact form submission from EcogenX website">
+          <!-- Use the box template and autoresponse -->
           <input type="hidden" name="_template" value="box">
-          <input type="hidden" name="_autoresponse"
-            value="Thank you for contacting EcogenX! We'll get back to you soon.">
+          <input type="hidden" name="_autoresponse" value="Thank you for contacting EcogenX! We'll get back to you soon.">
+          <!-- Redirect after successful submit -->
           <input type="hidden" name="_next" value="http://www.ecogenx.in/thank-you.html">
 
           <div class="mb-3">
@@ -135,8 +141,8 @@
       <div class="col-lg-6">
         <div class="ps-lg-4">
           <h5>Contact Details</h5>
-          <p><i class="fas fa-envelope me-2"></i> <a href="mailto:hello@ecogenx.go"
-              class="text-decoration-none text-light">hello@ecogenx.go</a></p>
+          <p><i class="fas fa-envelope me-2"></i> <a href="mailto:info@ecogenx.in"
+              class="text-decoration-none text-light">info@ecogenx.in</a></p>
           <p><i class="fas fa-globe me-2"></i> <a href="https://www.ecogenx.in" class="text-decoration-none text-light"
               target="_blank">www.ecogenx.in</a></p>
           <p><i class="fas fa-location-dot me-2"></i>302,16-2-701/1, MJR Classic,Malakpet, Near New Market Metro
@@ -144,9 +150,8 @@
           <p><i class="fas fa-phone me-2"></i> +91-7995423188</p>
 
           <h5 class="mt-4">Follow Us</h5>
-          <a href="#" class="text-light me-3"><i class="fab fa-facebook fa-lg"></i></a>
-          <a href="#" class="text-light me-3"><i class="fab fa-twitter fa-lg"></i></a>
-          <a href="#" class="text-light me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+          <a href="https://www.instagram.com/ecogenx.in" target="_blank" class="text-light me-3"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="https://www.linkedin.com/company/www.ecogenx.co/" target="_blank" class="text-light me-3"><i class="fab fa-linkedin fa-lg"></i></a>
         </div>
       </div>
     </div>
@@ -258,7 +263,7 @@
         </h2>
         <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
-            📧 Email: hello@ecogenx.in<br>
+            📧 Email: info@ecogenx.in<br>
             🌐 Website: www.ecogenx.in<br>
             📱 Follow us on Instagram, LinkedIn, Twitter, WhatsApp
           </div>
